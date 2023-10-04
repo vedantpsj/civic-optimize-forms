@@ -1,3 +1,4 @@
 /node_modules
 .blinkmrc.json
 tokens.json
+config.bat
